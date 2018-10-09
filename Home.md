@@ -13,4 +13,4 @@ Desktop
 ![main screen home assistant](https://preview.ibb.co/i9bstp/Untitled.png)
 
 Mobile
-https://image.ibb.co/cAp1m9/mobile.png
+![mobile](https://image.ibb.co/cAp1m9/mobile.png)
