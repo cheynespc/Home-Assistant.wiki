@@ -20,7 +20,7 @@ Umm everything
 * Philips TV 2016 Media Player
 * Lovelace picture elements
 
-Desktop
+[https://github.com/cheynespc/Home-Assistant/blob/master/lovelace/home_screen_desktop.yaml](Desktop )
 
 ![main screen home assistant](https://preview.ibb.co/i9bstp/Untitled.png)
 
