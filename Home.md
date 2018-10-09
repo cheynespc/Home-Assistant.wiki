@@ -1,6 +1,7 @@
 # Welcome to the Cheyne's PC Home-Assistant wiki!
 currently working on page finished soon 
 
+**Creating to lovelace versions one desktop and one mobile.**
 
 ## Links to my wiki pages.
 * weather module
@@ -8,4 +9,8 @@ currently working on page finished soon
 * Philips TV 2016 Media Player
 * Lovelace picture elements
 
+Desktop
 ![main screen home assistant](https://preview.ibb.co/i9bstp/Untitled.png)
+
+Mobile
+https://image.ibb.co/cAp1m9/mobile.png
