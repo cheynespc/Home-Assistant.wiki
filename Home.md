@@ -10,7 +10,9 @@ currently working on page finished soon
 * Lovelace picture elements
 
 Desktop
+
 ![main screen home assistant](https://preview.ibb.co/i9bstp/Untitled.png)
 
 Mobile
+
 ![mobile](https://image.ibb.co/cAp1m9/mobile.png)
