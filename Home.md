@@ -8,4 +8,4 @@ currently working on page finished soon
 * Philips TV 2016 Media Player
 * Lovelace picture elements
 
-![Main PAge](https://ibb.co/jYTSR9)
+![main screen home assistant](https://preview.ibb.co/i9bstp/Untitled.png)
