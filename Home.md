@@ -1,7 +1,7 @@
 # Welcome to the Cheyne's PC Home-Assistant wiki!
 currently working on page finished soon 
 
-**Creating to lovelace versions one desktop and one mobile.**
+**Creating Two lovelace versions one desktop and one mobile.**
 
 ## Links to my wiki pages.
 * weather module
