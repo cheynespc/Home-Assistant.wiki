@@ -1,6 +1,17 @@
 # Welcome to the Cheyne's PC Home-Assistant wiki!
 currently working on page finished soon 
 
+TODO:
+Umm everything
+
+* split current ui-lovelace.yaml into modules and individual yaml files
+* create page for each module
+* get images for each page 
+* link files on main page
+* link each page to relevant coding files
+
+
+
 **Creating Two lovelace versions one desktop and one mobile.**
 
 ## Links to my wiki pages.
